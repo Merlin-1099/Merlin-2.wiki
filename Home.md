@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My Topic Subtitle](#My-Topic-Subtitle)
+
 # Heading 1
 
 This is my text.
@@ -25,3 +29,5 @@ This is my text.
 [merlinsheeba.j.10@gmail.com](mailto:merlinsheeba.j.10@gmail.com)
 
 Welcome to the Merlin-2 wiki!
+
+
