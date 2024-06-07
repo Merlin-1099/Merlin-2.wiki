@@ -17,6 +17,11 @@ This is my text.
 
 ## Heading 2
 
+![image](https://github.com/Merlin-1099/Merlin-2/cat.jpg)
+
+
 ### Heading 3
+
+[merlinsheeba.j.10@gmail.com](mailto:merlinsheeba.j.10@gmail.com)
 
 Welcome to the Merlin-2 wiki!
