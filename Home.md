@@ -1,6 +1,6 @@
 # Table of Contents
 1. [My Topic Title](#Heading-1)
-2. [My Topic Subtitle](#My-Topic-Subtitle)
+2. [My Topic Subtitle](#this-is-an-image-of-a-cat)
 
 # Heading 1
 
@@ -19,15 +19,23 @@ This is my text.
 
 
 
-## Heading 2
+## This is an image of a cat
 
-![image](https://github.com/Merlin-1099/Merlin-2/cat.jpg)
+![image](https://github.com/Merlin-1099/Merlin-2/blob/main/Cat.jpg)
 
 
 ### Heading 3
 
 [merlinsheeba.j.10@gmail.com](mailto:merlinsheeba.j.10@gmail.com)
 
-Welcome to the Merlin-2 wiki!
+<div align="left">
+             <a href="https://www.youtube.com/watch?v=rd5UjwH0Yvc">
+                <img src="https://www.youtube.com/watch?v=rd5UjwH0Yvc/0.jpg" style="width:100%;">
+</a>
+</div>
+
+
+
+
 
 
